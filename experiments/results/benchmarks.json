@@ -1,0 +1,2981 @@
+[
+  {
+    "workload": "forwarding",
+    "config": {
+      "mode": "in-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 30,
+      "retired": 8,
+      "ipc": 0.26666666666666666,
+      "cpi": 3.75,
+      "stalls": {
+        "RAW dependency": 9,
+        "Memory ordering": 8
+      },
+      "average_rob": 3.6666666666666665,
+      "max_rob": 6,
+      "average_rs": 2.3666666666666667,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.06666666666666667,
+        "multiply": 0.0,
+        "divide": 0.5333333333333333,
+        "memory": 0.16666666666666666,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "forwarding",
+    "config": {
+      "mode": "in-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 27,
+      "retired": 8,
+      "ipc": 0.2962962962962963,
+      "cpi": 3.375,
+      "stalls": {
+        "RAW dependency": 11,
+        "Memory ordering": 8
+      },
+      "average_rob": 4.222222222222222,
+      "max_rob": 6,
+      "average_rs": 2.7777777777777777,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.07407407407407407,
+        "multiply": 0.0,
+        "divide": 0.5925925925925926,
+        "memory": 0.18518518518518517,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.1111111111111112
+  },
+  {
+    "workload": "forwarding",
+    "config": {
+      "mode": "in-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 27,
+      "retired": 8,
+      "ipc": 0.2962962962962963,
+      "cpi": 3.375,
+      "stalls": {
+        "RAW dependency": 12,
+        "Memory ordering": 9
+      },
+      "average_rob": 4.518518518518518,
+      "max_rob": 8,
+      "average_rs": 3.074074074074074,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.07407407407407407,
+        "multiply": 0.0,
+        "divide": 0.5925925925925926,
+        "memory": 0.18518518518518517,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.1111111111111112
+  },
+  {
+    "workload": "forwarding",
+    "config": {
+      "mode": "out-of-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 30,
+      "retired": 8,
+      "ipc": 0.26666666666666666,
+      "cpi": 3.75,
+      "stalls": {
+        "RAW dependency": 22,
+        "Memory ordering": 14
+      },
+      "average_rob": 3.6666666666666665,
+      "max_rob": 6,
+      "average_rs": 1.5666666666666667,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.06666666666666667,
+        "multiply": 0.0,
+        "divide": 0.5333333333333333,
+        "memory": 0.16666666666666666,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "forwarding",
+    "config": {
+      "mode": "out-of-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 27,
+      "retired": 8,
+      "ipc": 0.2962962962962963,
+      "cpi": 3.375,
+      "stalls": {
+        "RAW dependency": 26,
+        "Memory ordering": 16
+      },
+      "average_rob": 4.222222222222222,
+      "max_rob": 6,
+      "average_rs": 1.8518518518518519,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.07407407407407407,
+        "multiply": 0.0,
+        "divide": 0.5925925925925926,
+        "memory": 0.18518518518518517,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.1111111111111112
+  },
+  {
+    "workload": "forwarding",
+    "config": {
+      "mode": "out-of-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 27,
+      "retired": 8,
+      "ipc": 0.2962962962962963,
+      "cpi": 3.375,
+      "stalls": {
+        "RAW dependency": 30,
+        "Memory ordering": 17
+      },
+      "average_rob": 4.518518518518518,
+      "max_rob": 8,
+      "average_rs": 2.037037037037037,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.07407407407407407,
+        "multiply": 0.0,
+        "divide": 0.5925925925925926,
+        "memory": 0.18518518518518517,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.1111111111111112
+  },
+  {
+    "workload": "mixed",
+    "config": {
+      "mode": "in-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 23,
+      "retired": 9,
+      "ipc": 0.391304347826087,
+      "cpi": 2.5555555555555554,
+      "stalls": {
+        "RAW dependency": 7
+      },
+      "average_rob": 3.4782608695652173,
+      "max_rob": 7,
+      "average_rs": 2.217391304347826,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.15217391304347827,
+        "multiply": 0.13043478260869565,
+        "divide": 0.34782608695652173,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "mixed",
+    "config": {
+      "mode": "in-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 20,
+      "retired": 9,
+      "ipc": 0.45,
+      "cpi": 2.2222222222222223,
+      "stalls": {
+        "RAW dependency": 10
+      },
+      "average_rob": 4.3,
+      "max_rob": 7,
+      "average_rs": 2.85,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.175,
+        "multiply": 0.15,
+        "divide": 0.4,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.15
+  },
+  {
+    "workload": "mixed",
+    "config": {
+      "mode": "in-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 20,
+      "retired": 9,
+      "ipc": 0.45,
+      "cpi": 2.2222222222222223,
+      "stalls": {
+        "RAW dependency": 11,
+        "Execution unit busy": 1
+      },
+      "average_rob": 4.8,
+      "max_rob": 9,
+      "average_rs": 3.35,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.175,
+        "multiply": 0.15,
+        "divide": 0.4,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.15
+  },
+  {
+    "workload": "mixed",
+    "config": {
+      "mode": "out-of-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 21,
+      "retired": 9,
+      "ipc": 0.42857142857142855,
+      "cpi": 2.3333333333333335,
+      "stalls": {
+        "RAW dependency": 7
+      },
+      "average_rob": 3.619047619047619,
+      "max_rob": 7,
+      "average_rs": 0.7619047619047619,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.16666666666666666,
+        "multiply": 0.14285714285714285,
+        "divide": 0.38095238095238093,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0952380952380953
+  },
+  {
+    "workload": "mixed",
+    "config": {
+      "mode": "out-of-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 17,
+      "retired": 9,
+      "ipc": 0.5294117647058824,
+      "cpi": 1.8888888888888888,
+      "stalls": {
+        "RAW dependency": 9
+      },
+      "average_rob": 4.647058823529412,
+      "max_rob": 7,
+      "average_rs": 1.0588235294117647,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.20588235294117646,
+        "multiply": 0.17647058823529413,
+        "divide": 0.47058823529411764,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.3529411764705883
+  },
+  {
+    "workload": "mixed",
+    "config": {
+      "mode": "out-of-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 16,
+      "retired": 9,
+      "ipc": 0.5625,
+      "cpi": 1.7777777777777777,
+      "stalls": {
+        "RAW dependency": 13
+      },
+      "average_rob": 5.3125,
+      "max_rob": 9,
+      "average_rs": 1.375,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.21875,
+        "multiply": 0.1875,
+        "divide": 0.5,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.4375
+  },
+  {
+    "workload": "independent",
+    "config": {
+      "mode": "in-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 30,
+      "retired": 25,
+      "ipc": 0.8333333333333334,
+      "cpi": 1.2,
+      "stalls": {},
+      "average_rob": 2.5,
+      "max_rob": 3,
+      "average_rs": 0.8333333333333334,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.4166666666666667,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "independent",
+    "config": {
+      "mode": "in-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 18,
+      "retired": 25,
+      "ipc": 1.3888888888888888,
+      "cpi": 0.72,
+      "stalls": {},
+      "average_rob": 4.166666666666667,
+      "max_rob": 6,
+      "average_rs": 1.3888888888888888,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.6944444444444444,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.6666666666666667
+  },
+  {
+    "workload": "independent",
+    "config": {
+      "mode": "in-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 18,
+      "retired": 25,
+      "ipc": 1.3888888888888888,
+      "cpi": 0.72,
+      "stalls": {
+        "Execution unit busy": 12
+      },
+      "average_rob": 8.5,
+      "max_rob": 18,
+      "average_rs": 5.722222222222222,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.6944444444444444,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.6666666666666667
+  },
+  {
+    "workload": "independent",
+    "config": {
+      "mode": "out-of-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 30,
+      "retired": 25,
+      "ipc": 0.8333333333333334,
+      "cpi": 1.2,
+      "stalls": {},
+      "average_rob": 2.5,
+      "max_rob": 3,
+      "average_rs": 0.8333333333333334,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.4166666666666667,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "independent",
+    "config": {
+      "mode": "out-of-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 18,
+      "retired": 25,
+      "ipc": 1.3888888888888888,
+      "cpi": 0.72,
+      "stalls": {},
+      "average_rob": 4.166666666666667,
+      "max_rob": 6,
+      "average_rs": 1.3888888888888888,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.6944444444444444,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.6666666666666667
+  },
+  {
+    "workload": "independent",
+    "config": {
+      "mode": "out-of-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 18,
+      "retired": 25,
+      "ipc": 1.3888888888888888,
+      "cpi": 0.72,
+      "stalls": {
+        "Execution unit busy": 78
+      },
+      "average_rob": 8.5,
+      "max_rob": 18,
+      "average_rs": 5.722222222222222,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.6944444444444444,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.6666666666666667
+  },
+  {
+    "workload": "chain",
+    "config": {
+      "mode": "in-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 30,
+      "retired": 25,
+      "ipc": 0.8333333333333334,
+      "cpi": 1.2,
+      "stalls": {},
+      "average_rob": 2.5,
+      "max_rob": 3,
+      "average_rs": 0.8333333333333334,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.4166666666666667,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "chain",
+    "config": {
+      "mode": "in-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 29,
+      "retired": 25,
+      "ipc": 0.8620689655172413,
+      "cpi": 1.16,
+      "stalls": {
+        "RAW dependency": 23
+      },
+      "average_rob": 7.931034482758621,
+      "max_rob": 15,
+      "average_rs": 6.206896551724138,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.43103448275862066,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0344827586206897
+  },
+  {
+    "workload": "chain",
+    "config": {
+      "mode": "in-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 29,
+      "retired": 25,
+      "ipc": 0.8620689655172413,
+      "cpi": 1.16,
+      "stalls": {
+        "RAW dependency": 23,
+        "Reservation stations full": 4
+      },
+      "average_rob": 10.310344827586206,
+      "max_rob": 18,
+      "average_rs": 8.586206896551724,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.43103448275862066,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0344827586206897
+  },
+  {
+    "workload": "chain",
+    "config": {
+      "mode": "out-of-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 30,
+      "retired": 25,
+      "ipc": 0.8333333333333334,
+      "cpi": 1.2,
+      "stalls": {},
+      "average_rob": 2.5,
+      "max_rob": 3,
+      "average_rs": 0.8333333333333334,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.4166666666666667,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "chain",
+    "config": {
+      "mode": "out-of-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 29,
+      "retired": 25,
+      "ipc": 0.8620689655172413,
+      "cpi": 1.16,
+      "stalls": {
+        "RAW dependency": 144
+      },
+      "average_rob": 7.931034482758621,
+      "max_rob": 15,
+      "average_rs": 5.827586206896552,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.43103448275862066,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0344827586206897
+  },
+  {
+    "workload": "chain",
+    "config": {
+      "mode": "out-of-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 29,
+      "retired": 25,
+      "ipc": 0.8620689655172413,
+      "cpi": 1.16,
+      "stalls": {
+        "RAW dependency": 210,
+        "Reservation stations full": 4
+      },
+      "average_rob": 10.310344827586206,
+      "max_rob": 18,
+      "average_rs": 8.10344827586207,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.43103448275862066,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0344827586206897
+  },
+  {
+    "workload": "renaming",
+    "config": {
+      "mode": "in-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 14,
+      "retired": 7,
+      "ipc": 0.5,
+      "cpi": 2.0,
+      "stalls": {},
+      "average_rob": 2.2142857142857144,
+      "max_rob": 5,
+      "average_rs": 0.5,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.21428571428571427,
+        "multiply": 0.21428571428571427,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "renaming",
+    "config": {
+      "mode": "in-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 11,
+      "retired": 7,
+      "ipc": 0.6363636363636364,
+      "cpi": 1.5714285714285714,
+      "stalls": {
+        "RAW dependency": 1
+      },
+      "average_rob": 2.8181818181818183,
+      "max_rob": 6,
+      "average_rs": 0.7272727272727273,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.2727272727272727,
+        "multiply": 0.2727272727272727,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.2727272727272727
+  },
+  {
+    "workload": "renaming",
+    "config": {
+      "mode": "in-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 10,
+      "retired": 7,
+      "ipc": 0.7,
+      "cpi": 1.4285714285714286,
+      "stalls": {
+        "RAW dependency": 2
+      },
+      "average_rob": 3.4,
+      "max_rob": 7,
+      "average_rs": 1.1,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.3,
+        "multiply": 0.3,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.4
+  },
+  {
+    "workload": "renaming",
+    "config": {
+      "mode": "out-of-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 14,
+      "retired": 7,
+      "ipc": 0.5,
+      "cpi": 2.0,
+      "stalls": {},
+      "average_rob": 2.2142857142857144,
+      "max_rob": 5,
+      "average_rs": 0.5,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.21428571428571427,
+        "multiply": 0.21428571428571427,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "renaming",
+    "config": {
+      "mode": "out-of-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 11,
+      "retired": 7,
+      "ipc": 0.6363636363636364,
+      "cpi": 1.5714285714285714,
+      "stalls": {
+        "RAW dependency": 1
+      },
+      "average_rob": 2.8181818181818183,
+      "max_rob": 6,
+      "average_rs": 0.7272727272727273,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.2727272727272727,
+        "multiply": 0.2727272727272727,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.2727272727272727
+  },
+  {
+    "workload": "renaming",
+    "config": {
+      "mode": "out-of-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 10,
+      "retired": 7,
+      "ipc": 0.7,
+      "cpi": 1.4285714285714286,
+      "stalls": {
+        "RAW dependency": 2,
+        "Execution unit busy": 2
+      },
+      "average_rob": 3.4,
+      "max_rob": 7,
+      "average_rs": 1.1,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.3,
+        "multiply": 0.3,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.4
+  },
+  {
+    "workload": "loop",
+    "config": {
+      "mode": "in-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 40,
+      "retired": 27,
+      "ipc": 0.675,
+      "cpi": 1.4814814814814814,
+      "stalls": {},
+      "average_rob": 2.075,
+      "max_rob": 3,
+      "average_rs": 0.725,
+      "branches": 8,
+      "mispredictions": 2,
+      "prediction_accuracy": 0.75,
+      "squashed": 4,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.2375,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.2
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "loop",
+    "config": {
+      "mode": "in-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 31,
+      "retired": 27,
+      "ipc": 0.8709677419354839,
+      "cpi": 1.1481481481481481,
+      "stalls": {
+        "RAW dependency": 6
+      },
+      "average_rob": 4.354838709677419,
+      "max_rob": 11,
+      "average_rs": 2.5483870967741935,
+      "branches": 8,
+      "mispredictions": 2,
+      "prediction_accuracy": 0.75,
+      "squashed": 14,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.3064516129032258,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.25806451612903225
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.2903225806451613
+  },
+  {
+    "workload": "loop",
+    "config": {
+      "mode": "in-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 25,
+      "retired": 27,
+      "ipc": 1.08,
+      "cpi": 0.9259259259259259,
+      "stalls": {
+        "RAW dependency": 10
+      },
+      "average_rob": 5.92,
+      "max_rob": 19,
+      "average_rs": 3.64,
+      "branches": 8,
+      "mispredictions": 2,
+      "prediction_accuracy": 0.75,
+      "squashed": 24,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.38,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.32
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.6
+  },
+  {
+    "workload": "loop",
+    "config": {
+      "mode": "out-of-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 40,
+      "retired": 27,
+      "ipc": 0.675,
+      "cpi": 1.4814814814814814,
+      "stalls": {},
+      "average_rob": 2.075,
+      "max_rob": 3,
+      "average_rs": 0.725,
+      "branches": 8,
+      "mispredictions": 2,
+      "prediction_accuracy": 0.75,
+      "squashed": 4,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.2375,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.2
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "loop",
+    "config": {
+      "mode": "out-of-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 31,
+      "retired": 27,
+      "ipc": 0.8709677419354839,
+      "cpi": 1.1481481481481481,
+      "stalls": {
+        "RAW dependency": 21
+      },
+      "average_rob": 4.354838709677419,
+      "max_rob": 11,
+      "average_rs": 2.5483870967741935,
+      "branches": 8,
+      "mispredictions": 2,
+      "prediction_accuracy": 0.75,
+      "squashed": 14,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.3064516129032258,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.25806451612903225
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.2903225806451613
+  },
+  {
+    "workload": "loop",
+    "config": {
+      "mode": "out-of-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 25,
+      "retired": 27,
+      "ipc": 1.08,
+      "cpi": 0.9259259259259259,
+      "stalls": {
+        "RAW dependency": 47,
+        "Execution unit busy": 1
+      },
+      "average_rob": 5.92,
+      "max_rob": 19,
+      "average_rs": 3.64,
+      "branches": 8,
+      "mispredictions": 2,
+      "prediction_accuracy": 0.75,
+      "squashed": 24,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.38,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.32
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.6
+  },
+  {
+    "workload": "recovery",
+    "config": {
+      "mode": "in-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 22,
+      "retired": 6,
+      "ipc": 0.2727272727272727,
+      "cpi": 3.6666666666666665,
+      "stalls": {
+        "RAW dependency": 7
+      },
+      "average_rob": 2.6363636363636362,
+      "max_rob": 6,
+      "average_rs": 1.7727272727272727,
+      "branches": 1,
+      "mispredictions": 1,
+      "prediction_accuracy": 0.0,
+      "squashed": 4,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.09090909090909091,
+        "multiply": 0.0,
+        "divide": 0.36363636363636365,
+        "memory": 0.0,
+        "branch": 0.045454545454545456
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "recovery",
+    "config": {
+      "mode": "in-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 20,
+      "retired": 6,
+      "ipc": 0.3,
+      "cpi": 3.3333333333333335,
+      "stalls": {
+        "RAW dependency": 8
+      },
+      "average_rob": 3.35,
+      "max_rob": 6,
+      "average_rs": 2.35,
+      "branches": 1,
+      "mispredictions": 1,
+      "prediction_accuracy": 0.0,
+      "squashed": 4,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.1,
+        "multiply": 0.0,
+        "divide": 0.4,
+        "memory": 0.0,
+        "branch": 0.05
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.1
+  },
+  {
+    "workload": "recovery",
+    "config": {
+      "mode": "in-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 20,
+      "retired": 6,
+      "ipc": 0.3,
+      "cpi": 3.3333333333333335,
+      "stalls": {
+        "RAW dependency": 9
+      },
+      "average_rob": 3.75,
+      "max_rob": 8,
+      "average_rs": 2.65,
+      "branches": 1,
+      "mispredictions": 1,
+      "prediction_accuracy": 0.0,
+      "squashed": 4,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.1,
+        "multiply": 0.0,
+        "divide": 0.4,
+        "memory": 0.0,
+        "branch": 0.05
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.1
+  },
+  {
+    "workload": "recovery",
+    "config": {
+      "mode": "out-of-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 22,
+      "retired": 6,
+      "ipc": 0.2727272727272727,
+      "cpi": 3.6666666666666665,
+      "stalls": {
+        "RAW dependency": 7,
+        "Execution unit busy": 5
+      },
+      "average_rob": 2.6363636363636362,
+      "max_rob": 6,
+      "average_rs": 1.0454545454545454,
+      "branches": 1,
+      "mispredictions": 1,
+      "prediction_accuracy": 0.0,
+      "squashed": 4,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.13636363636363635,
+        "multiply": 0.0,
+        "divide": 0.36363636363636365,
+        "memory": 0.09090909090909091,
+        "branch": 0.045454545454545456
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "recovery",
+    "config": {
+      "mode": "out-of-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 20,
+      "retired": 6,
+      "ipc": 0.3,
+      "cpi": 3.3333333333333335,
+      "stalls": {
+        "RAW dependency": 8,
+        "Execution unit busy": 7
+      },
+      "average_rob": 3.35,
+      "max_rob": 6,
+      "average_rs": 1.25,
+      "branches": 1,
+      "mispredictions": 1,
+      "prediction_accuracy": 0.0,
+      "squashed": 4,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.15,
+        "multiply": 0.0,
+        "divide": 0.4,
+        "memory": 0.1,
+        "branch": 0.05
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.1
+  },
+  {
+    "workload": "recovery",
+    "config": {
+      "mode": "out-of-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 20,
+      "retired": 6,
+      "ipc": 0.3,
+      "cpi": 3.3333333333333335,
+      "stalls": {
+        "RAW dependency": 10,
+        "Execution unit busy": 8
+      },
+      "average_rob": 3.75,
+      "max_rob": 8,
+      "average_rs": 1.4,
+      "branches": 1,
+      "mispredictions": 1,
+      "prediction_accuracy": 0.0,
+      "squashed": 4,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.15,
+        "multiply": 0.0,
+        "divide": 0.4,
+        "memory": 0.1,
+        "branch": 0.05
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.1
+  },
+  {
+    "workload": "memory",
+    "config": {
+      "mode": "in-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 16,
+      "retired": 6,
+      "ipc": 0.375,
+      "cpi": 2.6666666666666665,
+      "stalls": {
+        "Memory ordering": 2,
+        "RAW dependency": 2
+      },
+      "average_rob": 2.3125,
+      "max_rob": 4,
+      "average_rs": 1.25,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.09375,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.4375,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "memory",
+    "config": {
+      "mode": "in-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 15,
+      "retired": 6,
+      "ipc": 0.4,
+      "cpi": 2.5,
+      "stalls": {
+        "RAW dependency": 5,
+        "Memory ordering": 3
+      },
+      "average_rob": 3.0,
+      "max_rob": 6,
+      "average_rs": 1.8666666666666667,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.1,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.4666666666666667,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0666666666666667
+  },
+  {
+    "workload": "memory",
+    "config": {
+      "mode": "in-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 15,
+      "retired": 6,
+      "ipc": 0.4,
+      "cpi": 2.5,
+      "stalls": {
+        "RAW dependency": 5,
+        "Memory ordering": 3
+      },
+      "average_rob": 3.2666666666666666,
+      "max_rob": 6,
+      "average_rs": 2.1333333333333333,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.1,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.4666666666666667,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0666666666666667
+  },
+  {
+    "workload": "memory",
+    "config": {
+      "mode": "out-of-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 16,
+      "retired": 6,
+      "ipc": 0.375,
+      "cpi": 2.6666666666666665,
+      "stalls": {
+        "Memory ordering": 2,
+        "RAW dependency": 5
+      },
+      "average_rob": 2.3125,
+      "max_rob": 4,
+      "average_rs": 1.0,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.09375,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.4375,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "memory",
+    "config": {
+      "mode": "out-of-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 15,
+      "retired": 6,
+      "ipc": 0.4,
+      "cpi": 2.5,
+      "stalls": {
+        "RAW dependency": 13,
+        "Memory ordering": 3
+      },
+      "average_rob": 3.0,
+      "max_rob": 6,
+      "average_rs": 1.4666666666666666,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.1,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.4666666666666667,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0666666666666667
+  },
+  {
+    "workload": "memory",
+    "config": {
+      "mode": "out-of-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 15,
+      "retired": 6,
+      "ipc": 0.4,
+      "cpi": 2.5,
+      "stalls": {
+        "RAW dependency": 15,
+        "Memory ordering": 4
+      },
+      "average_rob": 3.2666666666666666,
+      "max_rob": 6,
+      "average_rs": 1.6666666666666667,
+      "branches": 0,
+      "mispredictions": 0,
+      "prediction_accuracy": null,
+      "squashed": 0,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.1,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.4666666666666667,
+        "branch": 0.0
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0666666666666667
+  },
+  {
+    "workload": "sum",
+    "config": {
+      "mode": "in-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 40,
+      "retired": 19,
+      "ipc": 0.475,
+      "cpi": 2.1052631578947367,
+      "stalls": {
+        "RAW dependency": 8
+      },
+      "average_rob": 3.6,
+      "max_rob": 9,
+      "average_rs": 2.45,
+      "branches": 4,
+      "mispredictions": 2,
+      "prediction_accuracy": 0.5,
+      "squashed": 10,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.1375,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.3,
+        "branch": 0.1
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "sum",
+    "config": {
+      "mode": "in-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 33,
+      "retired": 19,
+      "ipc": 0.5757575757575758,
+      "cpi": 1.736842105263158,
+      "stalls": {
+        "RAW dependency": 10
+      },
+      "average_rob": 5.96969696969697,
+      "max_rob": 19,
+      "average_rs": 4.515151515151516,
+      "branches": 4,
+      "mispredictions": 2,
+      "prediction_accuracy": 0.5,
+      "squashed": 21,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.16666666666666666,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.36363636363636365,
+        "branch": 0.12121212121212122
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.2121212121212122
+  },
+  {
+    "workload": "sum",
+    "config": {
+      "mode": "in-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 33,
+      "retired": 19,
+      "ipc": 0.5757575757575758,
+      "cpi": 1.736842105263158,
+      "stalls": {
+        "RAW dependency": 18,
+        "Reservation stations full": 10
+      },
+      "average_rob": 8.151515151515152,
+      "max_rob": 20,
+      "average_rs": 6.696969696969697,
+      "branches": 4,
+      "mispredictions": 2,
+      "prediction_accuracy": 0.5,
+      "squashed": 34,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.16666666666666666,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.36363636363636365,
+        "branch": 0.12121212121212122
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.2121212121212122
+  },
+  {
+    "workload": "sum",
+    "config": {
+      "mode": "out-of-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 33,
+      "retired": 19,
+      "ipc": 0.5757575757575758,
+      "cpi": 1.736842105263158,
+      "stalls": {
+        "RAW dependency": 8
+      },
+      "average_rob": 3.0303030303030303,
+      "max_rob": 6,
+      "average_rs": 1.0909090909090908,
+      "branches": 4,
+      "mispredictions": 2,
+      "prediction_accuracy": 0.5,
+      "squashed": 4,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.16666666666666666,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.36363636363636365,
+        "branch": 0.12121212121212122
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.2121212121212122
+  },
+  {
+    "workload": "sum",
+    "config": {
+      "mode": "out-of-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 30,
+      "retired": 19,
+      "ipc": 0.6333333333333333,
+      "cpi": 1.5789473684210527,
+      "stalls": {
+        "RAW dependency": 17,
+        "Memory ordering": 2
+      },
+      "average_rob": 3.8333333333333335,
+      "max_rob": 11,
+      "average_rs": 1.5666666666666667,
+      "branches": 4,
+      "mispredictions": 3,
+      "prediction_accuracy": 0.25,
+      "squashed": 10,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.18333333333333332,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.4,
+        "branch": 0.13333333333333333
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.3333333333333333
+  },
+  {
+    "workload": "sum",
+    "config": {
+      "mode": "out-of-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 26,
+      "retired": 19,
+      "ipc": 0.7307692307692307,
+      "cpi": 1.368421052631579,
+      "stalls": {
+        "RAW dependency": 23,
+        "Memory ordering": 4
+      },
+      "average_rob": 5.076923076923077,
+      "max_rob": 16,
+      "average_rs": 2.1538461538461537,
+      "branches": 4,
+      "mispredictions": 3,
+      "prediction_accuracy": 0.25,
+      "squashed": 18,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.23076923076923078,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.46153846153846156,
+        "branch": 0.15384615384615385
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.5384615384615385
+  },
+  {
+    "workload": "dot",
+    "config": {
+      "mode": "in-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 55,
+      "retired": 21,
+      "ipc": 0.38181818181818183,
+      "cpi": 2.619047619047619,
+      "stalls": {
+        "Memory ordering": 9,
+        "RAW dependency": 12
+      },
+      "average_rob": 6.1454545454545455,
+      "max_rob": 17,
+      "average_rs": 5.054545454545455,
+      "branches": 3,
+      "mispredictions": 2,
+      "prediction_accuracy": 0.3333333333333333,
+      "squashed": 18,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.08181818181818182,
+        "multiply": 0.16363636363636364,
+        "divide": 0.0,
+        "memory": 0.32727272727272727,
+        "branch": 0.05454545454545454
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "dot",
+    "config": {
+      "mode": "in-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 50,
+      "retired": 21,
+      "ipc": 0.42,
+      "cpi": 2.380952380952381,
+      "stalls": {
+        "Memory ordering": 11,
+        "RAW dependency": 18,
+        "Reservation stations full": 11
+      },
+      "average_rob": 8.66,
+      "max_rob": 20,
+      "average_rs": 7.42,
+      "branches": 3,
+      "mispredictions": 2,
+      "prediction_accuracy": 0.3333333333333333,
+      "squashed": 26,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.09,
+        "multiply": 0.18,
+        "divide": 0.0,
+        "memory": 0.36,
+        "branch": 0.06
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.1
+  },
+  {
+    "workload": "dot",
+    "config": {
+      "mode": "in-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 50,
+      "retired": 21,
+      "ipc": 0.42,
+      "cpi": 2.380952380952381,
+      "stalls": {
+        "RAW dependency": 22,
+        "Memory ordering": 13,
+        "Reservation stations full": 20
+      },
+      "average_rob": 9.66,
+      "max_rob": 20,
+      "average_rs": 8.42,
+      "branches": 3,
+      "mispredictions": 2,
+      "prediction_accuracy": 0.3333333333333333,
+      "squashed": 34,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.09,
+        "multiply": 0.18,
+        "divide": 0.0,
+        "memory": 0.36,
+        "branch": 0.06
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.1
+  },
+  {
+    "workload": "dot",
+    "config": {
+      "mode": "out-of-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 43,
+      "retired": 21,
+      "ipc": 0.4883720930232558,
+      "cpi": 2.0476190476190474,
+      "stalls": {
+        "Memory ordering": 9,
+        "RAW dependency": 27
+      },
+      "average_rob": 4.116279069767442,
+      "max_rob": 7,
+      "average_rs": 1.8372093023255813,
+      "branches": 3,
+      "mispredictions": 3,
+      "prediction_accuracy": 0.0,
+      "squashed": 6,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.10465116279069768,
+        "multiply": 0.20930232558139536,
+        "divide": 0.0,
+        "memory": 0.4186046511627907,
+        "branch": 0.06976744186046512
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.2790697674418605
+  },
+  {
+    "workload": "dot",
+    "config": {
+      "mode": "out-of-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 36,
+      "retired": 21,
+      "ipc": 0.5833333333333334,
+      "cpi": 1.7142857142857142,
+      "stalls": {
+        "Memory ordering": 16,
+        "RAW dependency": 53
+      },
+      "average_rob": 6.166666666666667,
+      "max_rob": 14,
+      "average_rs": 2.75,
+      "branches": 3,
+      "mispredictions": 3,
+      "prediction_accuracy": 0.0,
+      "squashed": 10,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.125,
+        "multiply": 0.25,
+        "divide": 0.0,
+        "memory": 0.5,
+        "branch": 0.08333333333333333
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.5277777777777777
+  },
+  {
+    "workload": "dot",
+    "config": {
+      "mode": "out-of-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 33,
+      "retired": 21,
+      "ipc": 0.6363636363636364,
+      "cpi": 1.5714285714285714,
+      "stalls": {
+        "RAW dependency": 66,
+        "Memory ordering": 22
+      },
+      "average_rob": 7.545454545454546,
+      "max_rob": 12,
+      "average_rs": 3.3636363636363638,
+      "branches": 3,
+      "mispredictions": 2,
+      "prediction_accuracy": 0.3333333333333333,
+      "squashed": 2,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.15151515151515152,
+        "multiply": 0.2727272727272727,
+        "divide": 0.0,
+        "memory": 0.5454545454545454,
+        "branch": 0.09090909090909091
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.6666666666666667
+  },
+  {
+    "workload": "alternating",
+    "config": {
+      "mode": "in-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 68,
+      "retired": 39,
+      "ipc": 0.5735294117647058,
+      "cpi": 1.7435897435897436,
+      "stalls": {},
+      "average_rob": 1.8088235294117647,
+      "max_rob": 3,
+      "average_rs": 0.6617647058823529,
+      "branches": 16,
+      "mispredictions": 6,
+      "prediction_accuracy": 0.625,
+      "squashed": 16,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.16911764705882354,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.23529411764705882
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "alternating",
+    "config": {
+      "mode": "in-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 57,
+      "retired": 39,
+      "ipc": 0.6842105263157895,
+      "cpi": 1.4615384615384615,
+      "stalls": {
+        "RAW dependency": 10
+      },
+      "average_rob": 3.192982456140351,
+      "max_rob": 8,
+      "average_rs": 1.719298245614035,
+      "branches": 16,
+      "mispredictions": 6,
+      "prediction_accuracy": 0.625,
+      "squashed": 44,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.20175438596491227,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.2807017543859649
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.1929824561403508
+  },
+  {
+    "workload": "alternating",
+    "config": {
+      "mode": "in-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 53,
+      "retired": 39,
+      "ipc": 0.7358490566037735,
+      "cpi": 1.358974358974359,
+      "stalls": {
+        "RAW dependency": 22
+      },
+      "average_rob": 5.849056603773585,
+      "max_rob": 18,
+      "average_rs": 4.188679245283019,
+      "branches": 16,
+      "mispredictions": 6,
+      "prediction_accuracy": 0.625,
+      "squashed": 106,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.2169811320754717,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.3018867924528302
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.2830188679245282
+  },
+  {
+    "workload": "alternating",
+    "config": {
+      "mode": "out-of-order",
+      "width": 1,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 68,
+      "retired": 39,
+      "ipc": 0.5735294117647058,
+      "cpi": 1.7435897435897436,
+      "stalls": {},
+      "average_rob": 1.8088235294117647,
+      "max_rob": 3,
+      "average_rs": 0.6617647058823529,
+      "branches": 16,
+      "mispredictions": 6,
+      "prediction_accuracy": 0.625,
+      "squashed": 16,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.16911764705882354,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.23529411764705882
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.0
+  },
+  {
+    "workload": "alternating",
+    "config": {
+      "mode": "out-of-order",
+      "width": 2,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 57,
+      "retired": 39,
+      "ipc": 0.6842105263157895,
+      "cpi": 1.4615384615384615,
+      "stalls": {
+        "RAW dependency": 10,
+        "Execution unit busy": 3
+      },
+      "average_rob": 3.192982456140351,
+      "max_rob": 8,
+      "average_rs": 1.543859649122807,
+      "branches": 16,
+      "mispredictions": 6,
+      "prediction_accuracy": 0.625,
+      "squashed": 44,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.23684210526315788,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.2807017543859649
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.1929824561403508
+  },
+  {
+    "workload": "alternating",
+    "config": {
+      "mode": "out-of-order",
+      "width": 4,
+      "rob_size": 32,
+      "rs_size": 16,
+      "physical_registers": 64,
+      "forwarding": false,
+      "predictor": "two-bit",
+      "units": {
+        "alu": 2,
+        "multiply": 1,
+        "divide": 1,
+        "memory": 1,
+        "branch": 1
+      }
+    },
+    "metrics": {
+      "cycles": 53,
+      "retired": 39,
+      "ipc": 0.7358490566037735,
+      "cpi": 1.358974358974359,
+      "stalls": {
+        "RAW dependency": 44,
+        "Execution unit busy": 33
+      },
+      "average_rob": 5.849056603773585,
+      "max_rob": 18,
+      "average_rs": 3.4339622641509435,
+      "branches": 16,
+      "mispredictions": 6,
+      "prediction_accuracy": 0.625,
+      "squashed": 106,
+      "forwarded_loads": 0,
+      "unit_utilization": {
+        "alu": 0.330188679245283,
+        "multiply": 0.0,
+        "divide": 0.0,
+        "memory": 0.0,
+        "branch": 0.3018867924528302
+      }
+    },
+    "validation": "passed",
+    "speedup": 1.2830188679245282
+  }
+]

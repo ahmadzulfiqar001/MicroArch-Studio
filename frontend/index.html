@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9e1d2">
+  <title>MicroArch Studio · Processor Laboratory</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/src/app.js"></script>
+</head>
+<body>
+  <header class="sidebar">
+    <a class="brand" href="/"><span>MicroArch Studio</span></a>
+    <nav aria-label="Main navigation">
+      <button class="nav-item active" data-page="simulator">Simulator</button>
+      <button class="nav-item" data-page="comparison">Side-by-side demo</button>
+      <button class="nav-item" data-page="laboratory">Performance lab</button>
+      <button class="nav-item" data-page="gpu">GPU comparison</button>
+    </nav>
+    <span class="connection" id="connection">Connecting...</span>
+  </header>
+  <div class="workspace">
+    <span id="breadcrumb" class="sr-only">Simulator</span>
+    <main>
+      <div class="page-heading"><div><h1 id="page-title">Simulation workbench</h1><p id="page-subtitle">Configure the processor and inspect instruction execution.</p></div><button id="export" class="button">Export session</button></div>
+      <div id="error" class="notice error" role="alert" hidden></div>
+      <section id="simulator-page">
+        <div class="studio-layout">
+          <section class="panel program-panel">
+            <div class="panel-heading"><h2>Assembly program</h2></div>
+            <div class="program-options"><label for="workload">Example workload</label><select id="workload"></select><p id="workload-description"></p></div>
+            <div class="editor"><pre id="line-numbers" aria-hidden="true">1</pre><textarea id="source" aria-label="Assembly program" spellcheck="false" autocapitalize="off"></textarea></div>
+            <div class="editor-footer"><span id="line-count">0 lines</span><button class="text-button" id="check">Check syntax</button></div>
+            <div id="syntax-message" class="subtle" role="status">R0 is always zero. # starts a comment.</div>
+            <details class="settings"><summary>Processor configuration</summary>
+              <div class="form-grid">
+                <label>Scheduling<select id="mode"><option value="out-of-order">Out-of-order</option><option value="in-order">In-order</option></select></label>
+                <label>Pipeline width<select id="width"><option>1</option><option selected>2</option><option>4</option><option>8</option></select></label>
+                <label>ROB entries<input id="rob-size" type="number" min="2" max="128" value="32"></label>
+                <label>Reservation stations<input id="rs-size" type="number" min="1" max="128" value="16"></label>
+                <label>Physical registers<input id="physical-count" type="number" min="33" max="256" value="64"></label>
+                <label>Memory mode<select id="forwarding"><option value="off">Conservative</option><option value="on">Store-to-load forwarding</option></select></label>
+                <label>Branch predictor<select id="predictor"><option value="two-bit">2-bit saturating</option><option value="one-bit">1-bit</option><option value="not-taken">Always not taken</option></select></label>
+              </div>
+              <details><summary>Execution resources & initial memory</summary><div class="form-grid" id="unit-settings"></div><label class="memory-label">Initial memory (JSON)<textarea id="initial-memory" rows="3" spellcheck="false">{}</textarea></label></details>
+            </details>
+            <button id="reset" class="button full">↻ Apply & reset</button>
+          </section>
+          <div class="simulation-column">
+            <section class="panel architecture-panel">
+              <div class="panel-heading"><div><h2>Execution</h2><span class="subtle" id="config-description">2-wide out-of-order · conservative memory</span></div><span id="cpu-status" class="status">Ready</span></div>
+              <div class="metrics" id="metrics"></div>
+              <div class="transport"><div class="transport-buttons"><button id="play" class="button primary">▶ Play</button><button id="step" class="button">Step →</button><button id="run" class="button">Run to end</button></div><label class="speed-label">Speed<select id="speed"><option value="900">1×</option><option value="350" selected>2×</option><option value="100">4×</option></select></label></div>
+              <div class="cpu-map" id="cpu-map"></div><details class="waiting-details"><summary>Why are instructions waiting?</summary><div id="waiting"></div></details>
+              <div class="cycle-footer"><span><i class="live-dot"></i> <strong id="cycle-label">Cycle 0</strong></span><span id="event-summary">Load a workload to begin.</span></div>
+            </section>
+            <section class="panel timeline-panel"><div class="panel-heading"><h2>Execution timeline</h2><div class="legend"><span class="fetch">F Fetch</span><span class="dispatch">D Dispatch</span><span class="execute">E Execute</span><span class="commit">C Commit</span><span class="squash">× Squash</span></div></div><div id="timeline" class="table-scroll"></div><div class="replay"><button id="previous" class="text-button">← Previous</button><input id="replay" type="range" min="0" max="0" value="0" aria-label="Inspect recorded cycle"><button id="latest" class="text-button">Latest →</button><span id="replay-label">Live state</span></div></section>
+            <details class="panel inspector-panel"><summary class="inspector-summary">Registers, memory and processor details</summary><div class="tabs" role="tablist" aria-label="Processor inspectors"><button class="active" data-inspector="rob" role="tab" aria-selected="true">Reorder buffer</button><button data-inspector="registers" role="tab" aria-selected="false">Registers</button><button data-inspector="rename" role="tab" aria-selected="false">Renaming</button><button data-inspector="memory" role="tab" aria-selected="false">Memory / LSQ</button><button data-inspector="predictor" role="tab" aria-selected="false">Predictor</button><button data-inspector="stalls" role="tab" aria-selected="false">Stalls</button></div><div id="inspector" class="inspector"></div></details>
+            <div id="validation" class="validation"><span class="validation-icon">✓</span><div><strong>Architectural correctness</strong><p>Complete a run to compare against the sequential interpreter.</p></div></div>
+          </div>
+        </div>
+      </section>
+      <section id="comparison-page" hidden>
+        <div class="panel demo-toolbar">
+          <label>Quick demo<select id="demo-preset"><option value="mixed">Hidden parallelism</option><option value="chain">Dependency chain</option><option value="forwarding">Forwarding off / on</option></select></label>
+          <button class="button" id="demo-load">Load demo</button><button class="button" id="demo-copy">Use workbench program</button>
+          <button class="button primary" id="demo-play">Play both</button><button class="button" id="demo-step">Step both</button><button class="button" id="demo-run">Run both to end</button><button class="button" id="demo-reset">Reset both</button>
+        </div>
+        <p id="demo-description" role="status">Load a quick demo, then step or run both processors.</p>
+        <div id="demo-result" role="status"></div>
+        <div class="comparison-grid" id="demo-panels"></div>
+      </section>
+      <section id="laboratory-page" hidden><div class="panel lab-intro"><div><h2>Experiment setup</h2><p>Compare the program and initial memory currently in your workbench. All metrics come from the simulator.</p></div><div class="lab-actions"><select id="sweep" aria-label="Experiment type"><option value="modes">Scheduling & width</option><option value="alu">ALU count</option><option value="predictor">Branch predictor</option></select><button id="compare" class="button primary">Run experiment →</button><button id="export-lab" class="button" disabled>↓ CSV</button></div></div><div id="lab-results" class="panel empty-state">No experiment results yet.<p>Run an experiment to see cycle counts, IPC, stalls and validation.</p></div></section>
+      <section id="gpu-page" hidden>
+        <div class="panel gpu-console">
+          <h2>Vector addition</h2>
+          <p>Each GPU lane adds one pair of integers. Each group shares four instructions: load A, load B, add, store. The CPU runs the same calculation as an assembly loop.</p>
+          <form id="gpu-form">
+            <label>Vector A<input id="gpu-a" value="1,2,3,4,5,6,7,8,9,10" required></label>
+            <label>Vector B<input id="gpu-b" value="10,9,8,7,6,5,4,3,2,1" required></label>
+            <label>Lanes per group<select id="gpu-width"><option>4</option><option selected>8</option><option>16</option></select></label>
+            <button class="button primary">Run comparison</button>
+          </form>
+          <p id="gpu-message" role="status"></p>
+          <div id="gpu-results" hidden>
+            <h3>SIMT group inspector</h3>
+            <label>Inspect group <select id="gpu-group"></select></label>
+            <div id="gpu-lanes"></div>
+            <p id="gpu-metrics"></p>
+            <h3>Output vectors</h3>
+            <p id="gpu-cpu"></p><p id="gpu-output"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>MicroArch Studio <span>All timings are simulated processor cycles · No hardware performance claims</span></footer>
+  </div>
+</body>
+</html>
