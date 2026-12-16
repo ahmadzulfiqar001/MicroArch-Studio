@@ -240,3 +240,34 @@ h2 { font-size: 15px; }
 .gpu-lane.active { background: var(--active); }
 #gpu-output, #gpu-cpu { font-family: Consolas, monospace; }
 @media(max-width:740px) { .sidebar nav { flex-wrap: wrap; } }
+.sidebar nav, .sidebar { flex-wrap: wrap; }
+.analysis-tools, .analysis-key { display:flex; align-items:center; flex-wrap:wrap; gap:14px; font-size:13px; }
+.analysis-tools > span { margin-right:auto; }
+.analysis-tools select { width:64px; margin-left:6px; }
+#analysis-status { font-size:13px; }
+#analysis-results { display:grid; gap:18px; grid-template-columns:minmax(0,1fr); }
+.analysis-summary { display:grid; grid-template-columns:repeat(4,1fr); padding:20px; gap:16px; color:var(--muted); font-size:13px; }
+.analysis-summary strong { display:block; font-size:25px; color:var(--text); margin-top:5px; }
+.analysis-chart { padding:20px; }
+.analysis-key { margin:12px 0; }
+.analysis-key span::before { content:""; display:inline-block; width:10px; height:10px; margin-right:6px; border-radius:2px; }
+.analysis-row { display:grid; align-items:center; grid-template-columns:32% 1fr; gap:8px; font-size:12px; padding:6px 0; border-top:1px solid var(--line); }
+.analysis-bar { display:flex; align-items:center; padding-right:36px; font-variant-numeric:tabular-nums; }
+.analysis-bar i { height:8px; flex-shrink:0; margin-right:6px; border-radius:2px; }
+.analysis-bar:first-child i, .analysis-key span:first-child::before { background:#8598b3; }
+.analysis-bar:last-child i, .analysis-key span:last-child::before { background:var(--mint); }
+#analysis-results th { position:sticky; top:0; }
+#analysis-results table { font-size:12px; }
+@media(max-width:740px) { .analysis-summary { grid-template-columns:repeat(2,1fr); } }
+.savings { padding: 18px; }
+.savings p { font-size: 13px; }
+.savings table { border-collapse: separate; border-spacing: 3px; table-layout: fixed; }
+#analysis-results .savings th { position: static; font-size: 12px; white-space: normal; }
+.savings th:first-child { width: 30%; background: white; }
+.savings th:not(:first-child), .savings td { text-align: center; }
+.savings td { border: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.savings .selected-width { background: var(--text); color: white; }
+@media(max-width: 600px) {
+  .savings { padding: 10px; }
+  .savings th, .savings td { padding: 7px 2px; overflow-wrap: anywhere; white-space: normal; }
+}

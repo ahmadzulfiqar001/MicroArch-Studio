@@ -17,6 +17,7 @@
       <button class="nav-item" data-page="comparison">Side-by-side demo</button>
       <button class="nav-item" data-page="laboratory">Performance lab</button>
       <button class="nav-item" data-page="gpu">GPU comparison</button>
+      <button class="nav-item" data-page="analysis">Overall analysis</button>
     </nav>
     <span class="connection" id="connection">Connecting...</span>
   </header>
@@ -92,6 +93,16 @@
             <p id="gpu-cpu"></p><p id="gpu-output"></p>
           </div>
         </div>
+      </section>
+      <section id="analysis-page" hidden>
+        <div class="analysis-tools">
+          <span>All CPU presets with default resources and forwarding off</span>
+          <label>Issue width <select id="analysis-width"><option>1</option><option selected>2</option><option>4</option></select></label>
+          <button class="button primary" id="analysis-run">Run again</button>
+          <button class="button" id="analysis-csv" disabled>Export CSV</button>
+        </div>
+        <p id="analysis-status" role="status"></p>
+        <div id="analysis-results"></div>
       </section>
     </main>
     <footer>MicroArch Studio <span>All timings are simulated processor cycles · No hardware performance claims</span></footer>

@@ -1,4 +1,5 @@
 import './gpu.js';
+import {showAnalysis} from './analysis.js';
 import {initComparison, pauseComparison} from './comparison.js';
 import {request, download} from './api.js';
 import * as render from './render.js';
@@ -177,8 +178,10 @@ document.querySelectorAll('[data-page]').forEach(button => button.onclick = () =
   pauseComparison();
   const page = button.dataset.page;
   document.querySelectorAll('[data-page]').forEach(item => item.classList.toggle('active', item === button));
-  for (const name of ['simulator','laboratory','comparison','gpu']) $(`${name}-page`).hidden = page !== name;
-  const titles = {gpu: ['GPU comparison', 'Vector addition on CPU and simulated GPU.'], comparison: ['Side-by-side demo', 'Same program, controlled comparison.'], simulator: ['Simulation workbench', 'Configure the processor and inspect instruction execution.'], laboratory: ['Performance comparison', 'Compare scheduling, issue width and execution resources.']};
+  for (const name of ['simulator','laboratory','comparison','gpu','analysis']) $(`${name}-page`).hidden = page !== name;
+  $('export').hidden = page !== 'simulator';
+  if (page === 'analysis') showAnalysis();
+  const titles = {analysis: ['Overall analysis', 'CPU benchmark results'], gpu: ['GPU comparison', 'Vector addition on CPU and simulated GPU.'], comparison: ['Side-by-side demo', 'Same program, controlled comparison.'], simulator: ['Simulation workbench', 'Configure the processor and inspect instruction execution.'], laboratory: ['Performance comparison', 'Compare scheduling, issue width and execution resources.']};
   $('page-title').textContent = titles[page][0];
   $('page-subtitle').textContent = titles[page][1];
   $('breadcrumb').textContent = button.textContent.trim();
